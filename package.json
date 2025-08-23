@@ -2,20 +2,24 @@
   "name": "ez-piston-meta",
   "version": "1.0.0",
   "description": "A simple tool to easily get Minecraft's metadata files",
-  "license": "ISC",
-  "author": {
-    "name": "GameCreep35",
-    "url": "https://github.com/iGameCreep"
+  "main": "dist/cjs/index.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js",
+      "types": "./dist/types/index.d.ts"
+    }
   },
-  "homepage": "https://github.com/iGameCreep/piston-meta",
-  "bugs": {
-    "url": "https://github.com/iGameCreep/piston-meta/issues"
-  },
-  "type": "commonjs",
-  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "start": "tsc && node dist/index.js",
-    "build": "tsc",
+    "build:cjs": "tsc -p tsconfig.cjs.json",
+    "build:esm": "tsc -p tsconfig.esm.json",
+    "build": "npm run build:cjs && npm run build:esm",
+    "prepare": "npm run build",
     "test": "vitest"
   },
   "devDependencies": {
@@ -24,5 +28,11 @@
   },
   "dependencies": {
     "node-fetch": "^3.3.2"
+  },
+  "author": "GameCreep35 (https://github.com/iGameCreep)",
+  "license": "ISC",
+  "homepage": "https://github.com/iGameCreep/piston-meta",
+  "bugs": {
+    "url": "https://github.com/iGameCreep/piston-meta/issues"
   }
 }
