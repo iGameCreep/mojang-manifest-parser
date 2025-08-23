@@ -1,6 +1,6 @@
 {
   "name": "ez-piston-meta",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A simple tool to easily get Minecraft's metadata files",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
