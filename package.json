@@ -1,5 +1,5 @@
 {
-  "name": "@igamecreep/piston-meta",
+  "name": "ez-piston-meta",
   "version": "1.0.0",
   "description": "A simple tool to easily get Minecraft's metadata files",
   "license": "ISC",
