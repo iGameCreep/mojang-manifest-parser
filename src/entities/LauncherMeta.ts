@@ -15,10 +15,9 @@ export interface ILauncherVersionsManifest {
 
 export class LauncherMeta {
     public async getVersions(): Promise<ILauncherVersionsManifest> {
-        const data = await get<{
-            latest: ILauncherLatestVersion;
-            versions: any[];
-        }>(Endpoint.VERSION_MANIFEST);
+        const data = await get<ILauncherVersionsManifest>(
+            Endpoint.VERSION_MANIFEST
+        );
 
         return {
             latest: data.latest,

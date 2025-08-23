@@ -1,9 +1,16 @@
 {
-  "name": "mojang-parser",
+  "name": "@igamecreep/piston-meta",
   "version": "1.0.0",
-  "description": "A simple tool to easily get Mojang's data",
+  "description": "A simple tool to easily get Minecraft's metadata files",
   "license": "ISC",
-  "author": "",
+  "author": {
+    "name": "GameCreep35",
+    "url": "https://github.com/iGameCreep"
+  },
+  "homepage": "https://github.com/iGameCreep/piston-meta",
+  "bugs": {
+    "url": "https://github.com/iGameCreep/piston-meta/issues"
+  },
   "type": "commonjs",
   "main": "dist/index.js",
   "scripts": {
